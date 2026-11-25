@@ -1,3 +1,7 @@
 <h1>Welcome to Shelved</h1>
 <p>Your personal gameshelf</p>
 <p>You have {{ game_count }} games</p>
+
+{% for game in games %}
+<p>{{ game }}</p>
+{% endfor %}
