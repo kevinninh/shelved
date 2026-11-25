@@ -3,5 +3,5 @@
 <p>You have {{ game_count }} games</p>
 
 {% for game in games %}
-<p>{{ game }}</p>
+    <p>{{game.title}} - {{game.status}}</p>
 {% endfor %}

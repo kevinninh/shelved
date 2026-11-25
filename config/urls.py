@@ -19,8 +19,12 @@ from django.urls import path
 from django.http import HttpResponse
 from django.shortcuts import render
 
+games = [
+    {'title': 'Persona', 'status': 'Playing'},
+    {'title': 'Resident Evil', 'status': 'Finished'}
+]
+
 def welcome(request):
-    games = ['persona', 'resident evil', 'honkai star rail','final fantasy', 'zenless zone zero']
     game_count = len(games)  # Replace this with your actual game count logic
     return render(request, 'welcome.html', {'game_count': game_count, 'games': games})
 
