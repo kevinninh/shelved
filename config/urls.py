@@ -18,15 +18,8 @@ from django.contrib import admin
 from django.urls import path
 from django.http import HttpResponse
 from django.shortcuts import render
+from .views import welcome
 
-games = [
-    {'title': 'Persona', 'status': 'Playing'},
-    {'title': 'Resident Evil', 'status': 'Finished'}
-]
-
-def welcome(request):
-    game_count = len(games)  # Replace this with your actual game count logic
-    return render(request, 'welcome.html', {'game_count': game_count, 'games': games})
 
 urlpatterns = [
     path('admin/', admin.site.urls),

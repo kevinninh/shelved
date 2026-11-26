@@ -4,4 +4,6 @@
 
 {% for game in games %}
     <p>{{game.title}} - {{game.status}}</p>
+    {%empty%}
+        <p>You have no games in your shelf, add one!</p>
 {% endfor %}
