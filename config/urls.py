@@ -18,7 +18,7 @@ from django.contrib import admin
 from django.urls import path
 from django.http import HttpResponse
 from django.shortcuts import render
-from .views import welcome
+from games.views import welcome
 
 
 urlpatterns = [

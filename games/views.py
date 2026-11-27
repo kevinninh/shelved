@@ -1,5 +1,9 @@
 from django.shortcuts import render
-from config.views import games
+
+games = [
+  {'title':'persona 5', 'status':'playing'},
+  {'title':'resident evil', 'status':'completed'}
+]
 # Create your views here.
 def welcome(request):
     game_count = len(games)
